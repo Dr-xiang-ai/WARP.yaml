@@ -8,11 +8,4 @@ compatibility_flags = []
 [[kv_namespaces]]
 binding = "KV"
 id = "d58424a63ad648a7830ef7c0f5c15fec"
-
-
-
-
-
-
-
-
+# deploy: CMToolbox/WARP.yaml a62ea89
